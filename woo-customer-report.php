@@ -1,10 +1,9 @@
 <?php
 /*
 Plugin Name: Woo Customer Report
-Plugin URI: https://aryanplv.ir
 Description: نمایش گزارش مشتری‌ها و سفارش‌ها با فیلتر وضعیت، تعداد و تاریخ
 Version: 1.0
-Author: نام شما
+Author: plv
 Author URI: https://aryanplv.ir
 License: GPL-2.0-or-later
 Text Domain: woo-customer-report
@@ -244,3 +243,4 @@ add_shortcode('filter_customers', function() {
 
     return ob_get_clean();
 });
+
